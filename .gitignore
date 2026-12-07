@@ -1,0 +1,27 @@
+# Android Studio / Gradle
+.gradle/
+build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+.kotlin/
+
+# Machine-specific settings and SECRETS. Never commit these.
+local.properties
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# Release outputs
+/app/release/
+*.apk
+*.aab
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,42 @@
+M6 Launcher
+Copyright (C) 2026 the M6 Launcher contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See the LICENSE file for the full text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE.
+
+It is an independent project. It is not made, endorsed or supported by BYD,
+Tesla, Apple, Google, LTA or any other company named in it.
+
+-------------------------------------------------------------------------------
+Third-party libraries (used as dependencies, not copied into this repository)
+-------------------------------------------------------------------------------
+
+All are licensed under the Apache License 2.0, which is compatible with GPL-3.0.
+https://www.apache.org/licenses/LICENSE-2.0
+
+- AndroidX (Core, Activity, Lifecycle, DataStore) and Jetpack Compose
+  (UI, Foundation, Material 3, Material Icons): Copyright The Android Open
+  Source Project.
+- Kotlin standard library and kotlinx.serialization: Copyright JetBrains s.r.o.
+  and Kotlin Programming Language contributors.
+- Haze (dev.chrisbanes.haze): Copyright Christopher Banes and the Haze project
+  contributors. https://github.com/chrisbanes/haze
+
+-------------------------------------------------------------------------------
+Code adapted from other projects
+-------------------------------------------------------------------------------
+
+Vela (https://github.com/PimpinPumpkin/Vela), GPL-3.0:
+  No code adapted yet (v1 has no map). Any code adapted in v2 will be listed
+  here with the source file path and kept under GPL-3.0.
+
+OverDrive (https://github.com/yash-srivastava/Overdrive-release), MIT licence:
+  No code used yet (v1 has no vehicle integration). If any code or stubs from
+  its public repository are used in v2, its copyright line and the full MIT
+  licence text will be reproduced here, as that licence requires.
